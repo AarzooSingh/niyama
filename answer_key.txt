@@ -1,0 +1,17 @@
+# ANSWER KEY — the correct answers, written by a human who read the real circular.
+#
+# HOW TO USE THIS FILE (for the Rulebook person):
+# - Each rule is one block.
+# - Fill in the clause number, the correct frequency, and paste the rule's text.
+# - The "text" is what we feed the AI. The "frequency" is the TRUTH you decided.
+# - Add as many rules as you want (aim for 15-20). Just copy the block pattern.
+# - Frequency must be one of: Daily, Weekly, Monthly, Quarterly, Half-yearly, Annual, Continuous
+#
+# Lines starting with # are comments and are ignored.
+# Format for each rule:  clause | correct_frequency | the rule text
+
+4.1 | Continuous | Every stock broker shall preserve client ledger records for a minimum period of eight years.
+4.2 | Annual | Stock brokers shall submit a net-worth certificate, certified by a Chartered Accountant, to the stock exchange on an annual basis.
+5.3 | Weekly | Brokers shall carry out reconciliation of client funds and securities on a weekly basis and retain the reconciliation statement as evidence.
+6.1 | Annual | Every broker shall conduct an annual system audit through a CERT-In empanelled auditor and file the audit report with the exchange.
+7.4 | Monthly | Brokers shall report instances of client complaints and their redressal status to the exchange on a monthly basis.
